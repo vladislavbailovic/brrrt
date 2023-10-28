@@ -8,3 +8,4 @@ trace = []
 
 [dependencies]
 brrrt-core = { path = "../core" }
+brrrt-cli = { path = "../cli" }
